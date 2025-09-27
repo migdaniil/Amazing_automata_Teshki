@@ -1,0 +1,1 @@
+# Amazing_automata_Teshki
